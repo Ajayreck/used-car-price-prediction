@@ -1,0 +1,59 @@
+{
+  "raw_rows": 8128,
+  "clean_rows": 6695,
+  "train_rows": 5356,
+  "test_rows": 1339,
+  "features": [
+    "age",
+    "km_driven",
+    "mileage",
+    "engine",
+    "max_power",
+    "brand",
+    "fuel",
+    "owner"
+  ],
+  "best_model": "Gradient Boosting",
+  "results": {
+    "Baseline (median price)": {
+      "cv_mae": null,
+      "r2": -0.06463124358977446,
+      "mae": 290586.8864824496,
+      "rmse": 549286.9404333245,
+      "mape": 0.7930648528663042
+    },
+    "Linear Regression": {
+      "cv_mae": 98231.32703514147,
+      "r2": 0.846194788743852,
+      "mae": 100262.66241212314,
+      "rmse": 208778.22225767036,
+      "mape": 0.19998101636265245,
+      "best_settings": {}
+    },
+    "Random Forest": {
+      "cv_mae": 79182.35437792823,
+      "r2": 0.8920318485960805,
+      "mae": 78357.87478999952,
+      "rmse": 174923.23590847306,
+      "mape": 0.16570129159638988,
+      "best_settings": {
+        "max_features": 0.4,
+        "min_samples_leaf": 1
+      }
+    },
+    "Gradient Boosting": {
+      "cv_mae": 76117.1755985231,
+      "r2": 0.8989832476649349,
+      "mae": 78599.16797651874,
+      "rmse": 169198.44638671662,
+      "mape": 0.16289572299786728,
+      "best_settings": {
+        "learning_rate": 0.05,
+        "max_depth": 5
+      }
+    }
+  },
+  "range_low": 0.7740376426954673,
+  "range_high": 1.2756556611211618,
+  "range_coverage_on_test": 0.8073188946975355
+}
